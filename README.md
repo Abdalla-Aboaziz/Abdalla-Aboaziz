@@ -7,7 +7,7 @@
 
 <!-- Typing SVG -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+.NET+Developer;ASP.NET+Core+%7C+C%23+%7C+EF+Core;Clean+Architecture+%7C+REST+APIs;Always+Learning+%26+Building+🚀&font=Fira+Code&center=true&width=500&height=50&color=58a6ff&vCenter=true&pause=1000&size=22"/>
+
 </a>
 
 <br/><br/>
